@@ -2,6 +2,13 @@
 
 中文版单文件交互式撸猫网页。13 只猫，支持抚摸、拉尾巴、Web Audio 合成呼噜声、体格调节和夜间模式。
 
+> **English:** A single-page interactive cat-petting simulator — 13 cats to pet, pull tails, hear synthesized purring (Web Audio, no audio files), adjust body size and switch to night mode. Zero dependencies, works offline.
+
+## Play it
+
+- **GitHub Pages:** https://beatricezhu6-byte.github.io/pet-the-cat-simulator/ — open the link and start petting, no install needed.
+- Or download and double-click `index.html`.
+
 [Live Demo](https://pet-cat-sim.app.workbuddy.host/?sharecode=SLVSO2KW2E) · [下载 index.html](index.html)
 
 ## Features
